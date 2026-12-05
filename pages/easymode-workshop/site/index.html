@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-look="b">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>סדנת "איך להיות מעושר" · 25.12 · בני ברק</title>
+<meta name="description" content="סדנה פרונטלית עם ניב ישראלי: איך חיבור פנימי לייעוד ולמשמעות יוצר כסף והזדמנויות משנות חיים. יום שישי 25.12.26, 9:00, מיי קמפוס בני ברק. 30 מקומות בלבד.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="סדנת &quot;איך להיות מעושר&quot; · יום שישי 25.12 · בני ברק">
+<meta property="og:description" content="איך חיבור פנימי לייעוד ולמשמעות יוצר כסף והזדמנויות משנות חיים. 30 מקומות בלבד.">
+<meta property="og:url" content="https://easymode-workshop.netlify.app/">
+<meta property="og:image" content="https://easymode-workshop.netlify.app/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F1A2B">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/heebo-he.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/suez-he.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero.webp" as="image" fetchpriority="high">
+<style>
+@font-face{font-family:Heebo;src:url(fonts/heebo-he.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Heebo;src:url(fonts/heebo-lat.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF,U+FFFD}
+@font-face{font-family:Suez;src:url(fonts/suez-he.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Suez;src:url(fonts/suez-lat.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
+
+:root{--maxw:1120px;--r:18px}
+[data-look=a]{--bg:#F7F3EC;--bg2:#EFE7DA;--card:#FFFDF9;--ink:#1C2722;--muted:#47524C;--line:#DDD3C3;--accent:#2F5D4E;--accent-h:#244A3E;--on-accent:#fff;--hl:#9A6A22;--hfont:Heebo;--hw:800}
+[data-look=b]{--bg:#0F1A2B;--bg2:#132238;--card:#17283F;--ink:#F4EFE6;--muted:#E4DED3;--line:#2A3C57;--accent:#D4A84B;--accent-h:#E3BB62;--on-accent:#16120A;--hl:#E0B65C;--hfont:Suez;--hw:400}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Heebo,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:19px;line-height:1.7;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+.narrow{max-width:680px;margin:0 auto}
+h1,h2,h3{font-family:var(--hfont),Heebo,sans-serif;font-weight:var(--hw);line-height:1.2;letter-spacing:-.01em}
+h2{font-size:clamp(30px,5vw,44px);margin-bottom:28px}
+h3{font-size:22px;margin-bottom:8px}
+section{padding:72px 0}
+.alt{background:var(--bg2)}
+.hl{color:var(--hl)}
+
+/* hero */
+.hero{padding:28px 0 56px}
+.logo{width:84px;height:84px;margin-bottom:18px;filter:drop-shadow(0 0 18px rgba(224,182,92,.35))}
+.eyebrow{display:inline-block;font-size:15px;font-weight:700;letter-spacing:.02em;border:1.5px solid var(--line);border-radius:999px;padding:6px 14px;margin-bottom:18px;color:var(--muted)}
+.hero h1{font-size:clamp(38px,11.5vw,72px);margin-bottom:14px}
+.hero h1 .q{color:var(--hl);display:block}
+.sub{font-size:clamp(21px,2.6vw,26px);font-weight:700;line-height:1.45;margin-bottom:14px}
+.lead{color:var(--ink);font-weight:600;font-size:clamp(18px,2vw,20px);margin-bottom:26px}
+.hero-col{max-width:860px;text-align:center}
+.hero-col .cta{align-items:center}
+.hero-col .logo{margin-inline:auto}
+.hero-media{border-radius:var(--r);overflow:hidden;aspect-ratio:16/9;background:var(--card);margin:8px 0 26px;box-shadow:0 20px 50px -20px rgba(0,0,0,.7)}
+.hero-media img,.hero-media video,.hero-media iframe{width:100%;height:100%;object-fit:cover;display:block;border:0}
+
+/* cta */
+.cta{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:800;font-size:19px;line-height:1.35;padding:18px 30px;border-radius:14px;min-height:60px;max-width:100%;text-align:center;box-shadow:0 8px 24px -10px rgba(0,0,0,.45);transition:background .15s,transform .15s}
+.btn:hover{background:var(--accent-h);transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid var(--hl);outline-offset:3px}
+.btn svg{flex:none;width:20px;height:20px}
+.scarcity{font-size:16px;color:var(--muted);line-height:1.5}
+.scarcity strong{color:var(--ink)}
+.cta-block{text-align:center;padding-top:56px;padding-bottom:56px}
+.cta-block .cta{align-items:center}
+.cta-block p.ask{font-size:clamp(21px,2.6vw,26px);font-weight:700;margin-bottom:22px;line-height:1.45}
+
+/* details */
+.details{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:32px}
+.d{text-align:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:16px;line-height:1.45}
+.d b{display:block;font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.03em;margin-bottom:2px}
+.d span{font-weight:700;font-size:17px}
+.d a{text-decoration:underline;text-underline-offset:3px}
+
+/* story */
+.story p{margin-bottom:22px}
+.story .big{font-size:clamp(24px,3.4vw,32px);font-family:var(--hfont),Heebo,sans-serif;font-weight:var(--hw);line-height:1.35;margin:36px 0}
+.story .pull{border-inline-start:4px solid var(--hl);padding-inline-start:18px}
+
+/* topics */
+.topics{display:grid;gap:16px}
+.topic{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px}
+.topic .ic{width:56px;height:56px;color:var(--hl);margin-bottom:12px}
+.topic .ic svg{width:100%;height:100%}
+.topic p{color:var(--muted);font-size:18px}
+.topic p strong{color:var(--ink)}
+
+
+/* about */
+.about{display:grid;gap:32px;align-items:center;max-width:980px}
+.about-img{border-radius:var(--r);overflow:hidden;aspect-ratio:3/4;width:100%;max-width:400px;margin-inline:auto;box-shadow:0 20px 50px -20px rgba(0,0,0,.7)}
+.about-img img{width:100%;height:100%;object-fit:cover}
+.about-txt p{margin-bottom:18px}
+
+/* faq */
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:800;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;line-height:1;color:var(--hl)}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--muted)}
+
+footer{padding:40px 0 110px;font-size:15px;color:var(--muted);text-align:center;border-top:1px solid var(--line)}
+
+/* sticky mobile bar */
+.sticky{position:fixed;inset-inline:0;bottom:0;z-index:20;background:var(--bg);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;transform:translateY(110%);transition:transform .25s}
+.sticky.on{transform:none}
+.sticky .btn{flex:1;min-height:52px;padding:12px 16px;font-size:17px}
+.sticky small{font-size:13px;line-height:1.3;color:var(--muted);max-width:92px}
+
+.nb{white-space:nowrap}
+h1,h2,h3,.sub,.ask,.big{text-wrap:balance}
+p,li,.lead,.scarcity{text-wrap:pretty}
+@media (max-width:859px){
+  .hero,.story,.cta,.topic,.about-txt,footer,section h2,.d,details p{text-align:center}
+  .hero .cta{align-items:center}
+  .topic .ic{margin-inline:auto}
+  .logo{margin-inline:auto}
+  .story .pull{border:0;padding:0}
+  .story .pull::after{content:"";display:block;width:48px;height:3px;background:var(--hl);margin:14px auto 0;border-radius:2px}
+  summary{text-align:start}
+}
+@media (min-width:860px){
+  body{font-size:20px}
+  section{padding:96px 0}
+  .hero{padding:56px 0 80px}
+  .details{grid-template-columns:repeat(4,1fr)}
+  .topics{grid-template-columns:1fr 1fr}
+  .about{grid-template-columns:.85fr 1.15fr;gap:56px}
+  .sticky{display:none}
+  footer{padding-bottom:40px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<main>
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap hero-col">
+    <img class="logo" src="img/logo.webp" width="96" height="96" alt="לוגו ניב ישראלי">
+    <span class="eyebrow">סדנה פרונטלית · שישי 25.12 · בני ברק</span>
+    <h1>סדנת <span class="q">"איך להיות מעושר"</span></h1>
+    <p class="sub">איך חיבור פנימי לייעוד ולמשמעות יוצר כסף והזדמנויות משנות חיים</p>
+    <!-- MEDIA: replace the img with the invitation video when ready (16:9) -->
+    <div class="hero-media" id="video"><img src="img/hero.webp" width="1280" height="720" alt="ניב מנחה סדנה מול משתתפים" fetchpriority="high"></div>
+    <p class="lead">יש גרסה שלך שחיה על <span class="nb">EASY MODE</span>, ומשיגה את מה שהיא רוצה בלי לחץ, מלחמה ומרדף.</p>
+    <div class="cta">
+        <a class="btn" href="https://pay.sumit.co.il/4gndnw/18s3r4l/" id="cta-hero">אני רוצה להגיע לסדנה ולהתחיל ליצור הזדמנויות<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+        <p class="scarcity"><strong>מקום מצומצם ל-<span class="nb">30 אנשים</span> בלבד.</strong> אפשר לרכוש גם כרטיס זוגי לחבר.</p>
+      </div>
+    <div class="details" aria-label="פרטי הסדנה">
+      <div class="d"><b>מתי</b><span>שישי, 25.12.26</span></div>
+      <div class="d"><b>שעה</b><span>9:00 בבוקר</span></div>
+      <div class="d"><b>איפה</b><span><a href="https://www.google.com/maps/search/?api=1&query=%D7%94%D7%9C%D7%97%22%D7%99+21+%D7%91%D7%A0%D7%99+%D7%91%D7%A8%D7%A7" target="_blank" rel="noopener">מיי קמפוס, <span class="nb">הלח"י 21</span>, <span class="nb">בני ברק</span></a></span></div>
+      <div class="d"><b>כרטיס</b><span><span class="nb">₪120 לכרטיס</span><br><span class="nb">₪190 זוגי</span></span></div>
+    </div>
+  </div>
+</header>
+
+<!-- FOR WHO -->
+<section class="alt" id="for-who">
+  <div class="wrap narrow story">
+    <h2>למי זה מתאים?</h2>
+    <p>בניתי את הסדנה הזאת לאנשים כמוך<br>שיש להם פוטנציאל ענק,<br>אבל משום מה לא רואים את זה במציאות.</p>
+    <p>זאת לא הפעם הראשונה שניסית לשנות את המצב בבנק, בעסק, לעזוב מקומות שכבר לא מתאימים לך.</p>
+    <p>אבל משום מה,<br>הכל נשאר בדיוק באותו המקום.</p>
+    <p>קמים בבוקר עם אותן המחשבות,<br>אותן תחושות, אותן תגובות.<br>וחיים את אותו היום, כל יום מחדש.</p>
+    <p>ובגלל שזה קורה כל כך הרבה פעמים,<br>זה לא רק הפך "להרגל".<br>זה כבר נהיה חלק מהזהות שלך.</p>
+    <p class="big pull">אבל זה לא מי שאת/ה.</p>
+    <p>יש גרסה שלך שעושה מלא כסף,<br>שיש לה המון ביטחון, שלווה ורוגע,<br>והיא לא צריכה להוכיח כלום לאף אחד.</p>
+    <p>לא צריך שנים של "טיפול"<br>כדי להגיע אליה,<br>וממש לא צריך "לדחוף חזק"<br>כדי להשיג את התוצאות שלה.</p>
+    <p>יש כוחות עוצמתיים שלא מדברים עליהם בשום ייעוץ עסקי, אימון מנטלי, וממש לא בבית שלך, לגבי איך לגרום להזדמנויות להגיע אליך.</p>
+    <p class="big"><span class="hl">הכוחות שיכולים לעזור לך ליצור <span class="nb">תוצאות של עשור</span> <span class="nb">בשנה אחת.</span></span></p>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="padding:0">
+  <div class="wrap cta-block">
+    <p class="ask">רוצה לשבור את הלופ<br>ולהתחיל לראות איך הדברים<br>מתחילים לזוז בשבילך?<br><span class="hl">נדבר על הכל בסדנה.</span></p>
+    <div class="cta">
+      <a class="btn" href="https://pay.sumit.co.il/4gndnw/18s3r4l/">אני רוצה להגיע לסדנה ולהתחיל ליצור הזדמנויות<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+      <p class="scarcity"><strong>מקום מצומצם ל-<span class="nb">30 אנשים</span> בלבד.</strong> אפשר לרכוש גם כרטיס זוגי לחבר.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TOPICS -->
+<section class="alt">
+  <div class="wrap">
+    <h2>הנה עוד קצת ממה שנדבר עליו בסדנה</h2>
+    <div class="topics">
+      <div class="topic"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"/><path d="M17.6 6.5a3 3 0 0 0 .4-1.375"/><path d="M6 5.125a3 3 0 0 0 .4 1.375"/><path d="M12 5v13"/></svg></div><h3>איך ליצור שינוי דרך התת־מודע</h3><p>נלמד איך המוח שלנו באמת עובד, ואיך לחווט מחדש את הרגלי החשיבה והדפוסים שלנו, מבפנים החוצה.</p></div>
+      <div class="topic"><div class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="27" r="4.5"/><path d="M15 46v-4a9 9 0 0 1 18 0v4"/><circle cx="8" cy="8" r="6.5"/><text x="8" y="11.2" font-size="9" font-weight="800" text-anchor="middle" fill="currentColor" stroke="none" font-family="Heebo,Arial">₪</text><circle cx="40" cy="8" r="6.5"/><text x="40" y="11.2" font-size="9" font-weight="800" text-anchor="middle" fill="currentColor" stroke="none" font-family="Heebo,Arial">₪</text><path d="M13 13l6 6M19 14v5h-5"/><path d="M35 13l-6 6M29 14v5h5"/><path d="M24 4v10M20.5 11l3.5 3.5 3.5-3.5"/></svg></div><h3>איך להרחיב את הכלי שלי לשפע והזדמנויות</h3><p>נבין שיש גבול מאוד ברור עד כמה אדם מסוגל "לדחוף" ולהשתמש בכוח כדי להשיג כסף, ואספר איך משחק הכסף והעסקים הוא בכלל מסע התפתחות רוחני.</p></div>
+      <div class="topic"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg></div><h3>איך לחיות על <span class="nb">EASY MODE</span></h3><p>ניזכר בייעוד שלנו, במי שאנחנו תמיד היינו באמת, לפני שאנשים אחרים שמו עלינו טייטלים ומסכות. נגלה את הרצונות האמיתיים שלנו ואת החוזקות הטבעיות שלנו, <strong>שיוצרות תוצאות יוצאות דופן בלי מאמץ.</strong></p></div>
+      <div class="topic"><div class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="14" width="34" height="20" rx="4"/><path d="M38 20h3a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-3"/><path d="M23 17l-6 8h6l-2 6 7-9h-6z" fill="currentColor"/></svg></div><h3>איך להעלות את רמת האנרגיה שלי</h3><p>איך האנרגיה שלנו משפיעה על ההזדמנויות שמגיעות אלינו, על תשומת הלב שלנו, והכי חשוב: על התחושות שלנו בכל יום. כי התחושות שלנו הן חוויית החיים.</p></div>
+    </div>
+  </div>
+  <div class="wrap cta-block" style="padding-bottom:0">
+    <p class="ask">רוצה לשבור את הלופ<br>ולהתחיל לראות איך הדברים<br>מתחילים לזוז בשבילך?</p>
+    <div class="cta">
+      <a class="btn" href="https://pay.sumit.co.il/4gndnw/18s3r4l/">אני רוצה להגיע לסדנה ולהתחיל ליצור הזדמנויות<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+      <p class="scarcity"><strong>מקום מצומצם ל-<span class="nb">30 אנשים</span> בלבד.</strong> אפשר לרכוש גם כרטיס זוגי לחבר.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section>
+  <div class="wrap about">
+    <div class="about-img"><img src="img/about.webp" width="800" height="1067" loading="lazy" alt="ניב ישראלי מחייך בסלפי בטיול"></div>
+    <div class="about-txt">
+      <h2>מי אני?</h2>
+      <p>אני ניב ישראלי. במשך שנים הייתי שותף ומנהל ב"סקייל רווחי" וליוויתי בעלי עסקים בצמיחה, שיווק ומכירות.</p>
+      <p>ראיתי מקרוב אנשים שהשיגו הכול על הנייר, ועדיין הרגישו שמשהו לא מסתדר. גם אני הייתי שם.</p>
+      <p>היום אני עובד עם אנשים שאפתניים על מה שקורה מתחת לתוצאות: זהות, דפוסים, גוף ורגש. כדי שההצלחה הבאה תתאים להם באמת.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="alt">
+  <div class="wrap narrow">
+    <h2>שאלות נפוצות</h2>
+    <details><summary>איפה ומתי זה קורה?</summary><p>יום שישי, 25.12.26, בשעה 9:00 בבוקר, במיי קמפוס, רחוב הלח"י 21, בני ברק.</p></details>
+    <details><summary>אפשר להגיע עם חבר או בן/בת זוג?</summary><p>כן. יש כרטיס זוגי ב-₪190 (במקום ₪240 לשני כרטיסים בודדים). בוחרים אותו בעמוד התשלום.</p></details>
+    <details><summary>מה קורה אחרי התשלום?</summary><p>מיד אחרי הרכישה תעבור לשאלון קצר, שיעזור לי להכיר אותך לעומק לפני הסדנה.</p></details>
+    <details><summary>כמה מקומות יש?</summary><p>30 מקומות בלבד. ההרשמה נסגרת כשהמקומות נגמרים.</p></details>
+  </div>
+  <div class="wrap cta-block" style="padding-bottom:0">
+    <p class="ask">מתראים ב-25.12?</p>
+    <div class="cta">
+      <a class="btn" href="https://pay.sumit.co.il/4gndnw/18s3r4l/">אני רוצה להגיע לסדנה ולהתחיל ליצור הזדמנויות<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
+      <p class="scarcity"><strong>מקום מצומצם ל-<span class="nb">30 אנשים</span> בלבד.</strong> אפשר לרכוש גם כרטיס זוגי לחבר.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><img src="img/logo.webp" width="48" height="48" alt="" loading="lazy" style="margin:0 auto 12px;width:48px;height:48px">סדנת "איך להיות מעושר" · ניב ישראלי · מיי קמפוס, <span class="nb">הלח"י 21</span>, <span class="nb">בני ברק</span></div>
+</footer>
+
+<div class="sticky" id="sticky" aria-hidden="true">
+  <a class="btn" href="https://pay.sumit.co.il/4gndnw/18s3r4l/" tabindex="-1">אני רוצה להגיע לסדנה</a>
+  <small>30 מקומות בלבד · 25.12 · 9:00</small>
+</div>
+
+<script>
+(function(){
+  var t=new URLSearchParams(location.search).get('theme');
+  if(t==='a'||t==='b'){document.documentElement.dataset.theme=t;}
+  var s=document.getElementById('sticky'),h=document.getElementById('cta-hero');
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(e){s.classList.toggle('on',!e[0].isIntersecting&&e[0].boundingClientRect.top<0)}).observe(h);
+  }
+})();
+</script>
+</body>
+</html>

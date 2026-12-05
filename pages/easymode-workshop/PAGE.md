@@ -1,0 +1,12 @@
+# סדנת "איך להיות מעושר"
+
+- Live: https://easymode-workshop.netlify.app (Netlify site `easymode-workshop`, id 83642980-7e78-46b2-9a79-9487addbfe9c)
+- Preview artifact: https://claude.ai/artifact/FvWJPv14u8gVTdpoaDGoq6 (slug 78d86af2-9486-47fd-b23a-c1068b5d0315)
+- Payment: https://pay.sumit.co.il/4gndnw/18s3r4l/ → after purchase redirects to Niv's Google Form questionnaire
+- Event: Friday 25.12.26, 9:00, My Campus, HaLehi 21, Bnei Brak. ₪120 single / ₪190 couple. 30 seats.
+- Copy source: Google Doc 1TlQOki0-HF3rwXb8LEmnvaHl5no2MqCqT_NKkdd4zIE. Photos: Drive folder 1KaOsFKuLHwIONJGfMIlCRNseiStLLJvx
+
+## Open items (Dec 5, 2026)
+- Invitation video (16:9) not filmed yet: replace the img in `#video` (hero-media).
+- No end time, parking or cancellation policy on the page by Niv's choice; add a cancellation policy before paid ads.
+- Niv to confirm: test purchase reaches the questionnaire; Suez One shows on the live site; Netlify icon gone.
