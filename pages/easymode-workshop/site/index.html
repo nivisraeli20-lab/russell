@@ -64,6 +64,8 @@ section{padding:72px 0}
 .btn:hover{background:var(--accent-h);transform:translateY(-1px)}
 .btn:focus-visible{outline:3px solid var(--hl);outline-offset:3px}
 .btn svg{flex:none;width:20px;height:20px}
+.btn.soldout,.btn.soldout:hover{background:transparent;color:var(--hl);border:2px solid var(--accent);transform:none;cursor:default;letter-spacing:.06em;flex-direction:column;gap:2px;font-size:22px;padding:14px 34px}
+.btn.soldout small{font-size:16px;font-weight:700;letter-spacing:0;color:var(--ink)}
 .scarcity{font-size:16px;color:var(--muted);line-height:1.5}
 .scarcity strong{color:var(--ink)}
 .cta-block{text-align:center;padding-top:56px;padding-bottom:56px}
@@ -145,21 +147,21 @@ p,li,.lead,.scarcity{text-wrap:pretty}
 <header class="hero">
   <div class="wrap hero-col">
     <img class="logo" src="img/logo.webp" width="96" height="96" alt="לוגו ניב ישראלי">
-    <span class="eyebrow">סדנה פרונטלית · שישי 25.12 · בני ברק</span>
+    <span class="eyebrow">סולד אאוט · שישי 25.12 · בני ברק</span>
     <h1>סדנת <span class="q">"איך להיות מעושר"</span></h1>
     <p class="sub">איך חיבור פנימי לייעוד ולמשמעות יוצר כסף והזדמנויות משנות חיים</p>
     <!-- MEDIA: replace the img with the invitation video when ready (16:9) -->
     <div class="hero-media" id="video"><img src="img/hero.webp" width="1280" height="720" alt="ניב מנחה סדנה מול משתתפים" fetchpriority="high"></div>
     <p class="lead">יש גרסה שלך שחיה על <span class="nb">EASY MODE</span>, ומשיגה את מה שהיא רוצה בלי לחץ, מלחמה ומרדף.</p>
     <div class="cta">
-        <a class="btn" href="https://pay.sumit.co.il/4gndnw/18s3r4l/" data-umami-event="cta-click" data-umami-event-button="hero" id="cta-hero">אני רוצה להגיע לסדנה ולהתחיל ליצור הזדמנויות<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
-        <p class="scarcity"><strong>מקום מצומצם ל-<span class="nb">30 אנשים</span> בלבד.</strong> אפשר לרכוש גם כרטיס זוגי לחבר.</p>
+        <span class="btn soldout" id="cta-hero" role="status">SOLD OUT<small>כל המקומות נתפסו</small></span>
+        <p class="scarcity"><strong>תודה לכל מי שנרשם.</strong> <span class="nb">נתראה ביום שישי 25.12</span> <span class="nb">בשעה 9:00</span></p>
       </div>
     <div class="details" aria-label="פרטי הסדנה">
       <div class="d"><b>מתי</b><span>שישי, 25.12.26</span></div>
       <div class="d"><b>שעה</b><span>9:00 בבוקר</span></div>
       <div class="d"><b>איפה</b><span><a href="https://www.google.com/maps/search/?api=1&query=%D7%94%D7%9C%D7%97%22%D7%99+21+%D7%91%D7%A0%D7%99+%D7%91%D7%A8%D7%A7" target="_blank" rel="noopener">מיי קמפוס, <span class="nb">הלח"י 21</span>, <span class="nb">בני ברק</span></a></span></div>
-      <div class="d"><b>כרטיס</b><span><span class="nb">₪120 לכרטיס</span><br><span class="nb">₪190 זוגי</span></span></div>
+      <div class="d"><b>כרטיסים</b><span>אזלו</span></div>
     </div>
   </div>
 </header>
@@ -186,8 +188,8 @@ p,li,.lead,.scarcity{text-wrap:pretty}
   <div class="wrap cta-block">
     <p class="ask">רוצה לשבור את הלופ<br>ולהתחיל לראות איך הדברים<br>מתחילים לזוז בשבילך?<br><span class="hl">נדבר על הכל בסדנה.</span></p>
     <div class="cta">
-      <a class="btn" href="https://pay.sumit.co.il/4gndnw/18s3r4l/" data-umami-event="cta-click" data-umami-event-button="after-story">אני רוצה להגיע לסדנה ולהתחיל ליצור הזדמנויות<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
-      <p class="scarcity"><strong>מקום מצומצם ל-<span class="nb">30 אנשים</span> בלבד.</strong> אפשר לרכוש גם כרטיס זוגי לחבר.</p>
+      <span class="btn soldout" role="status">SOLD OUT<small>כל המקומות נתפסו</small></span>
+      <p class="scarcity"><strong>תודה לכל מי שנרשם.</strong> <span class="nb">נתראה ביום שישי 25.12</span> <span class="nb">בשעה 9:00</span></p>
     </div>
   </div>
 </section>
@@ -206,8 +208,8 @@ p,li,.lead,.scarcity{text-wrap:pretty}
   <div class="wrap cta-block" style="padding-bottom:0">
     <p class="ask">רוצה לשבור את הלופ<br>ולהתחיל לראות איך הדברים<br>מתחילים לזוז בשבילך?</p>
     <div class="cta">
-      <a class="btn" href="https://pay.sumit.co.il/4gndnw/18s3r4l/" data-umami-event="cta-click" data-umami-event-button="after-topics">אני רוצה להגיע לסדנה ולהתחיל ליצור הזדמנויות<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
-      <p class="scarcity"><strong>מקום מצומצם ל-<span class="nb">30 אנשים</span> בלבד.</strong> אפשר לרכוש גם כרטיס זוגי לחבר.</p>
+      <span class="btn soldout" role="status">SOLD OUT<small>כל המקומות נתפסו</small></span>
+      <p class="scarcity"><strong>תודה לכל מי שנרשם.</strong> <span class="nb">נתראה ביום שישי 25.12</span> <span class="nb">בשעה 9:00</span></p>
     </div>
   </div>
 </section>
@@ -230,15 +232,13 @@ p,li,.lead,.scarcity{text-wrap:pretty}
   <div class="wrap narrow">
     <h2>שאלות נפוצות</h2>
     <details><summary>איפה ומתי זה קורה?</summary><p>יום שישי, 25.12.26, בשעה 9:00 בבוקר, במיי קמפוס, רחוב הלח"י 21, בני ברק.</p></details>
-    <details><summary>אפשר להגיע עם חבר או בן/בת זוג?</summary><p>כן. יש כרטיס זוגי ב-₪190 (במקום ₪240 לשני כרטיסים בודדים). בוחרים אותו בעמוד התשלום.</p></details>
-    <details><summary>מה קורה אחרי התשלום?</summary><p>מיד אחרי הרכישה תעבור לשאלון קצר, שיעזור לי להכיר אותך לעומק לפני הסדנה.</p></details>
-    <details><summary>כמה מקומות יש?</summary><p>30 מקומות בלבד. ההרשמה נסגרת כשהמקומות נגמרים.</p></details>
+    <details><summary>כמה מקומות יש?</summary><p>30 מקומות, וכולם נתפסו. ההרשמה סגורה.</p></details>
   </div>
   <div class="wrap cta-block" style="padding-bottom:0">
     <p class="ask">מתראים ב-25.12?</p>
     <div class="cta">
-      <a class="btn" href="https://pay.sumit.co.il/4gndnw/18s3r4l/" data-umami-event="cta-click" data-umami-event-button="final">אני רוצה להגיע לסדנה ולהתחיל ליצור הזדמנויות<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></a>
-      <p class="scarcity"><strong>מקום מצומצם ל-<span class="nb">30 אנשים</span> בלבד.</strong> אפשר לרכוש גם כרטיס זוגי לחבר.</p>
+      <span class="btn soldout" role="status">SOLD OUT<small>כל המקומות נתפסו</small></span>
+      <p class="scarcity"><strong>תודה לכל מי שנרשם.</strong> <span class="nb">נתראה ביום שישי 25.12</span> <span class="nb">בשעה 9:00</span></p>
     </div>
   </div>
 </section>
@@ -248,21 +248,6 @@ p,li,.lead,.scarcity{text-wrap:pretty}
   <div class="wrap"><img src="img/logo.webp" width="48" height="48" alt="" loading="lazy" style="margin:0 auto 12px;width:48px;height:48px">סדנת "איך להיות מעושר" · ניב ישראלי · מיי קמפוס, <span class="nb">הלח"י 21</span>, <span class="nb">בני ברק</span></div>
 </footer>
 
-<div class="sticky" id="sticky" aria-hidden="true">
-  <a class="btn" href="https://pay.sumit.co.il/4gndnw/18s3r4l/" data-umami-event="cta-click" data-umami-event-button="sticky" tabindex="-1">אני רוצה להגיע לסדנה</a>
-  <small>30 מקומות בלבד · 25.12 · 9:00</small>
-</div>
-
-<script>
-(function(){
-  var t=new URLSearchParams(location.search).get('theme');
-  if(t==='a'||t==='b'){document.documentElement.dataset.theme=t;}
-  var s=document.getElementById('sticky'),h=document.getElementById('cta-hero');
-  if('IntersectionObserver' in window){
-    new IntersectionObserver(function(e){s.classList.toggle('on',!e[0].isIntersecting&&e[0].boundingClientRect.top<0)}).observe(h);
-  }
-})();
-</script>
 <script>
 (function(){
   var seen={};
