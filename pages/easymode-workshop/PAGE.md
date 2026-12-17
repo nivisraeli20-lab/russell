@@ -10,3 +10,8 @@
 - Invitation video (16:9) not filmed yet: replace the img in `#video` (hero-media).
 - No end time, parking or cancellation policy on the page by Niv's choice; add a cancellation policy before paid ads.
 - Niv to confirm: test purchase reaches the questionnaire; Suez One shows on the live site; Netlify icon gone.
+
+## Sold out (17.12.26)
+- Page shows bright-red SOLD OUT; payment buttons, prices and sticky bar removed.
+- Waitlist: Tally form https://tally.so/r/o9B0eN (edit: https://tally.so/forms/o9B0eN/edit). Niv connects Google Sheets in Tally's Integrations tab (nivisraeli20).
+- Sumit and Grow payment pages must be closed by Niv.
