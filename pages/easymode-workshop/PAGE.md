@@ -14,4 +14,5 @@
 ## Sold out (17.12.26)
 - Page shows bright-red SOLD OUT; payment buttons, prices and sticky bar removed.
 - Waitlist: Tally form https://tally.so/r/o9B0eN (edit: https://tally.so/forms/o9B0eN/edit). Niv connects Google Sheets in Tally's Integrations tab (nivisraeli20).
+- Waitlist sheet (Tally → Sheets, nivisraeli20): https://docs.google.com/spreadsheets/d/1ds0mGMO73R87qq4cnG4uA81WMMi4jQZKvTlUYoYpOCI/edit — tested 17.12, row arrives.
 - Sumit and Grow payment pages must be closed by Niv.
