@@ -6,6 +6,8 @@
 - Event: Friday 25.12.26, 9:00, My Campus, HaLehi 21, Bnei Brak. ₪120 single / ₪190 couple. 30 seats.
 - Copy source: Google Doc 1TlQOki0-HF3rwXb8LEmnvaHl5no2MqCqT_NKkdd4zIE. Photos: Drive folder 1KaOsFKuLHwIONJGfMIlCRNseiStLLJvx
 
+See AUTOMATION.md for payments, Make, Rav Messer, message drafts and accounts.
+
 ## Open items (Dec 5, 2026)
 - Invitation video (16:9) not filmed yet: replace the img in `#video` (hero-media).
 - No end time, parking or cancellation policy on the page by Niv's choice; add a cancellation policy before paid ads.

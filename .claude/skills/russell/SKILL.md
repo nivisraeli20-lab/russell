@@ -45,6 +45,11 @@ Do not touch his other Netlify sites (e.g. niv-israeli) unless asked.
 - Do not decide his title for him (coach, spiritual teacher, consultant). His bio may mention "סקייל רווחי" as past experience.
 - Language "סדנה פרונטלית", not "סדנה חיה".
 
+- Always answer in Hebrew (he noticed and objected when replies came in English).
+- Sold out: replace every buy button with a bright-red filled "SOLD OUT / כל המקומות נתפסו" label (#FF2B2B, white text, glow), red "SOLD OUT" in the pill, remove prices, payment links and sticky bar, and add a gold waitlist button ("אני רוצה להיכנס לרשימת ההמתנה לסדנה הבאה") to a Tally form that feeds Google Sheets. Remind him to close the payment pages.
+- Forms: he prefers Tally + its native Google Sheets integration over custom scripts. Tally free plan: advanced styling and owner-email address need Pro.
+- Automations and accounts for each event live in `pages/<site>/AUTOMATION.md`. Read it before touching payments, Make or email.
+
 ## Facts to re-check, not assume
 
 His business, prices, dates and plans change. Confirm before reusing anything from an earlier page. For law, tax, consumer rules (cancellation policy, accessibility statement in Israel): give questions for a lawyer or accountant, never present an estimate as professional advice.
