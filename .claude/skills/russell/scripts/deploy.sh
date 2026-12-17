@@ -1,9 +1,11 @@
 #!/usr/bin/env bash
 # Deploy a landing page folder to Netlify (production). Creates the site if missing.
 # Usage: deploy.sh <site-dir> <site-name>      e.g. deploy.sh ./site easymode-workshop
-# Auth: the Netlify token is injected by the environment's network proxy for api.netlify.com.
+# Auth: in the cloud the token is injected by the network proxy for api.netlify.com.
+#       On Niv's computer set NETLIFY_AUTH_TOKEN (never paste it into chat or commit it).
 set -euo pipefail
 DIR=$(cd "$1" && pwd); NAME="$2"; API=https://api.netlify.com/api/v1
+curl() { if [ -n "${NETLIFY_AUTH_TOKEN:-}" ]; then command curl -H "Authorization: Bearer $NETLIFY_AUTH_TOKEN" "$@"; else command curl "$@"; fi; }
 ID=$(curl -s "$API/sites/$NAME.netlify.app" | python3 -c "import sys,json;print(json.load(sys.stdin).get('id') or '')" 2>/dev/null || true)
 if [ -z "$ID" ]; then
   ID=$(curl -s -X POST "$API/sites" -H "Content-Type: application/json" -d "{\"name\":\"$NAME\"}" | python3 -c "import sys,json;j=json.load(sys.stdin);print(j.get('id') or '')")

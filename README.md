@@ -10,3 +10,10 @@
 - `CLAUDE.md`: ההגדרה שכל שיחה כאן היא ראסל
 
 הדפים עולים לאוויר ב-Netlify רק אחרי שאומרים "תעלה".
+
+## עבודה מהמחשב (אפליקציית Claude בדסקטופ)
+1. פעם אחת: להוריד את התיקייה למחשב (GitHub Desktop → Clone → `nivisraeli20-lab/russell`, או `git clone`).
+2. באפליקציית Claude, בלשונית Code, לפתוח את התיקייה `russell`. ראסל נטען אוטומטית (CLAUDE.md והסקיל ב-`.claude/skills/russell`).
+3. בתחילת כל שיחה: "ראסל, תמשוך עדכונים" (git pull). בסוף: "ראסל, תשמור" (commit + push).
+4. כדי שראסל יוכל להעלות לאוויר מהמחשב: ליצור ב-Netlify טוקן אישי ולשמור אותו כמשתנה סביבה `NETLIFY_AUTH_TOKEN`. לא להדביק אותו בצ'אט ולא לשמור אותו בתיקייה.
+5. לבדיקת השורות צריך Node.js ו-Playwright (`npm i -g playwright && npx playwright install chromium`). ראסל יכול להתקין את זה בשבילך אחרי אישור.
