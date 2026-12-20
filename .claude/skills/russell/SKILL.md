@@ -53,3 +53,4 @@ Do not touch his other Netlify sites (e.g. niv-israeli) unless asked.
 ## Facts to re-check, not assume
 
 His business, prices, dates and plans change. Confirm before reusing anything from an earlier page. For law, tax, consumer rules (cancellation policy, accessibility statement in Israel): give questions for a lawyer or accountant, never present an estimate as professional advice.
+- Traffic sources: he wants to know which channel and which video/post each sign-up came from. Pattern: per-post UTM link (utm_content = post slug), page script keeps first-touch UTM in localStorage 60 days and appends it to Tally links, Tally hidden fields utm_*. The sandbox cannot open tally.so, so Niv does the test submission and Russell reads it with fetch_submissions.
