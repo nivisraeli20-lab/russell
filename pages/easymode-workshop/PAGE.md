@@ -22,5 +22,5 @@ See AUTOMATION.md for payments, Make, Rav Messer, message drafts and accounts.
 ## YouTube source tracking (20.12.26) – LIVE (deploy 6b28058a, Tally published)
 - Page script saves utm_source/medium/campaign/content on first visit (localStorage, 60 days; a new UTM link overrides) and appends them to every Tally button. No UTM but referrer youtube.com → utm_source=youtube (video unknown).
 - Tally o9B0eN: hidden fields utm_source, utm_medium, utm_campaign, utm_content, ref (ref unused) added; form published 20.12.
-- Link pattern per video: https://easymode-workshop.netlify.app/?utm_source=youtube&utm_medium=video&utm_campaign=easymode&utm_content=<video-slug>
+- Short link per video: https://easymode-workshop.netlify.app/yt/<video-slug> (site/_redirects, 302 to the full UTM link). Long form still works.
 - After going live: test submission, check the new columns reach the waitlist sheet (Tally docs don't say if new fields add columns automatically); delete the test row.
