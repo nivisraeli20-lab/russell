@@ -18,3 +18,9 @@ See AUTOMATION.md for payments, Make, Rav Messer, message drafts and accounts.
 - Waitlist: Tally form https://tally.so/r/o9B0eN (edit: https://tally.so/forms/o9B0eN/edit). Niv connects Google Sheets in Tally's Integrations tab (nivisraeli20).
 - Waitlist sheet (Tally → Sheets, nivisraeli20): https://docs.google.com/spreadsheets/d/1ds0mGMO73R87qq4cnG4uA81WMMi4jQZKvTlUYoYpOCI/edit — tested 17.12, row arrives.
 - Sumit and Grow payment pages must be closed by Niv.
+
+## YouTube source tracking (20.12.26) – NOT LIVE YET
+- Page script saves utm_source/medium/campaign/content on first visit (localStorage, 60 days; a new UTM link overrides) and appends them to every Tally button. No UTM but referrer youtube.com → utm_source=youtube (video unknown).
+- Tally o9B0eN: hidden fields utm_source, utm_medium, utm_campaign, utm_content, ref (ref unused) added; form NOT published yet.
+- Link pattern per video: https://easymode-workshop.netlify.app/?utm_source=youtube&utm_medium=video&utm_campaign=easymode&utm_content=<video-slug>
+- After going live: test submission, check the new columns reach the waitlist sheet (Tally docs don't say if new fields add columns automatically); delete the test row.

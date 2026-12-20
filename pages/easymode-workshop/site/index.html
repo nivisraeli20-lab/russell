@@ -263,6 +263,20 @@ p,li,.lead,.scarcity{text-wrap:pretty}
   },{threshold:.35});
   if(io)document.querySelectorAll('[data-track]').forEach(function(el){io.observe(el)});
 })();
+/* Source tracking: keep where the visitor came from (first visit, 60 days) and pass it to the Tally form as hidden fields. */
+(function(){
+  var K='src_attr',keys=['utm_source','utm_medium','utm_campaign','utm_content'],q=new URLSearchParams(location.search),a={},got=0;
+  keys.forEach(function(k){var v=q.get(k);if(v){a[k]=v.slice(0,100);got=1;}});
+  if(!got){var r=document.referrer||'';
+    if(/youtube\.com|youtu\.be/i.test(r)){a.utm_source='youtube';got=1;}
+    else if(r&&r.indexOf(location.host)<0){try{a.utm_source=new URL(r).hostname.replace(/^www\./,'');got=1;}catch(e){}}}
+  var old=null;try{old=JSON.parse(localStorage.getItem(K)||'null');}catch(e){}
+  if(old&&old.t&&Date.now()-old.t>5184e6)old=null;
+  if(got&&(!old||q.get('utm_source'))){a.t=Date.now();old=a;try{localStorage.setItem(K,JSON.stringify(a));}catch(e){}}
+  if(!old)return;
+  document.querySelectorAll('a[href^="https://tally.so/"]').forEach(function(l){
+    var u=new URL(l.href);keys.forEach(function(k){if(old[k])u.searchParams.set(k,old[k]);});l.href=u.toString();});
+})();
 </script>
 </body>
 </html>
