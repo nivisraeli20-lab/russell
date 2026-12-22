@@ -126,7 +126,7 @@ int main(int c,char**v){
     float dx=x+.5f-X,dy=y+.5f-Y,e=(dx*dx+dy*dy)/(sz*sz),g=b*(expf(-e*.9f)+.10f*expf(-e*.16f));float*p=im+3*((size_t)y*W+x);
     p[0]+=g*mx(.75f,1,wm);p[1]+=g*mx(.8f,.8f,wm);p[2]+=g*mx(1,.5f,wm);}}
   float ex=k.exp*(.94f+.10f*br)*(.94f+.12f*lo)*1.7f;
-  ex*=mx(.25f,1,ss(0,12,T));ex*=mx(1,.45f,ss(TOTAL-60,TOTAL-5,T)); // never fully black
+  ex*=mx(.25f,1,ss(0,12,T));ex*=mx(1,.85f,ss(TOTAL-60,TOTAL-5,T)); // never fully black
   #pragma omp parallel for
   for(int y=0;y<H;y++)for(int x=0;x<W;x++){size_t i=(size_t)y*W+x;float*p=im+3*i;
    float lu=.25f*p[0]+.6f*p[1]+.15f*p[2];for(int z=0;z<3;z++)p[z]=fmaxf(0,lu+(p[z]-lu)*1.22f);
