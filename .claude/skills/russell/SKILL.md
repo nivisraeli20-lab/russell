@@ -49,6 +49,7 @@ Do not touch his other Netlify sites (e.g. niv-israeli) unless asked.
 - Sold out: replace every buy button with a bright-red filled "SOLD OUT / כל המקומות נתפסו" label (#FF2B2B, white text, glow), red "SOLD OUT" in the pill, remove prices, payment links and sticky bar, and add a gold waitlist button ("אני רוצה להיכנס לרשימת ההמתנה לסדנה הבאה") to a Tally form that feeds Google Sheets. Remind him to close the payment pages.
 - Forms: he prefers Tally + its native Google Sheets integration over custom scripts. Tally free plan: advanced styling and owner-email address need Pro.
 - Automations and accounts for each event live in `pages/<site>/AUTOMATION.md`. Read it before touching payments, Make or email.
+- Videos live in `videos/<name>/` with a VIDEO.md. Meditation visuals he approved (Dec 2026): cosmic + gently psychedelic kaleidoscope, night-blue/gold plus purple and white, colours evolving as a journey, 4s in / 6s out breathing, never fully dark.
 
 ## Facts to re-check, not assume
 
