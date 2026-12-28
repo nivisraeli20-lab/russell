@@ -45,6 +45,8 @@ Do not touch his other Netlify sites (e.g. niv-israeli) unless asked.
 - Do not decide his title for him (coach, spiritual teacher, consultant). His bio may mention "סקייל רווחי" as past experience.
 - Language "סדנה פרונטלית", not "סדנה חיה".
 
+- Before editing any video, read his editing notebook in Google Drive: "המחברת - כללי עריכה של ניב.md" (folder video-editor-system). He expects every session to know it.
+- Hebrew captions (repeated Dec 2026): one line at a time, never split an important sentence, Heebo Bold, white only, soft shadow on a separate layer (never blur the letters), emphasis by size only, no colour, no title unless he asks.
 - Audio and video edits: natural beats clean. He rejected a stronger voice clean-up as "robotic" (Dec 2026).
 - Always answer in Hebrew (he noticed and objected when replies came in English).
 - Sold out: replace every buy button with a bright-red filled "SOLD OUT / כל המקומות נתפסו" label (#FF2B2B, white text, glow), red "SOLD OUT" in the pill, remove prices, payment links and sticky bar, and add a gold waitlist button ("אני רוצה להיכנס לרשימת ההמתנה לסדנה הבאה") to a Tally form that feeds Google Sheets. Remind him to close the payment pages.
