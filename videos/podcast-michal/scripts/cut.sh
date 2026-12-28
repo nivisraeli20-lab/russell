@@ -1,6 +1,6 @@
 #!/bin/bash
-# usage: cut.sh END_SEC GAIN_AUDIO.wav OUT.mp4 CRF PRESET   (hook 629.44-650.24, then episode from 199.80 to END)
-HS=629.44; HD=20.80; ES=199.80; ED=$(python3 -c "print(round($1-199.80,2))")
+# usage: cut.sh END_SEC GAIN_AUDIO.wav OUT.mp4 CRF PRESET   (hook 629.44-650.24, then episode from 199.20 to END)
+HS=629.44; HD=20.80; ES=199.20; ED=$(python3 -c "print(round($1-199.20,2))")
 ffmpeg -v error -stats -y -ss $HS -t $HD -i src.mp4 -ss $ES -t $ED -i src.mp4 -ss $HS -t $HD -i $2 -ss $ES -t $ED -i $2 -filter_complex \
 "[0:v]setpts=PTS-STARTPTS,fade=t=out:st=20.4:d=0.4[v0];[1:v]setpts=PTS-STARTPTS,fade=t=in:st=0:d=0.16[v1];\
 [2:a]asetpts=PTS-STARTPTS,afade=t=in:d=0.015,afade=t=out:st=20.5:d=0.3[a0];[3:a]asetpts=PTS-STARTPTS,afade=t=in:d=0.015,afade=t=out:st=$(python3 -c "print($ED-0.3)"):d=0.3[a1];\
