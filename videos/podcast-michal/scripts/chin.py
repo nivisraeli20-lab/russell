@@ -9,6 +9,3 @@ for i,f in enumerate(F):
     R.append((round(i*.08,2),round(float(b[1]+b[3])*2),round(float(mouth)*2),round(float(mouth+.62*(mouth-eye))*2)))
 json.dump(R,open(f"chin{n}.json","w"));ok=[r for r in R if r[1]];print("found",len(ok),len(R))
 for k,l in((1,"box bottom"),(2,"mouth"),(3,"chin est")):print(l,np.percentile([r[k] for r in ok],[1,50,95,99,100]).round())
-m=max(ok,key=lambda r:r[1]);print("lowest at",m)
-i=int(m[0]/.08);g=F[i].copy();cv2.line(g,(0,m[1]//2),(W,m[1]//2),(0,0,255),2);cv2.line(g,(0,m[3]//2),(W,m[3]//2),(0,255,0),2)
-j=len(F)//3;h=F[j].copy();r=R[j];cv2.line(h,(0,r[1]//2),(W,r[1]//2),(0,0,255),2);cv2.line(h,(0,r[3]//2),(W,r[3]//2),(0,255,0),2);cv2.imwrite("cap/chin.jpg",np.hstack([g,h])[250:750])
