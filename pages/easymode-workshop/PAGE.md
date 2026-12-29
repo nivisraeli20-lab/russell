@@ -24,3 +24,5 @@ See AUTOMATION.md for payments, Make, Rav Messer, message drafts and accounts.
 - Tally o9B0eN: hidden fields utm_source, utm_medium, utm_campaign, utm_content, ref (ref unused) added; form published 20.12.
 - Short link per video: https://easymode-workshop.netlify.app/yt/<video-slug> (site/_redirects, 302 to the full UTM link). Long form still works.
 - After going live: test submission, check the new columns reach the waitlist sheet (Tally docs don't say if new fields add columns automatically); delete the test row.
+- Verified 29.12: /yt/easymode-1 → 302 to UTM link (curl). Waitlist sheet now has columns utm_source…ref (D–H). 7 sign-ups 21–28.12, all utm_source=ig / link_in_bio (Instagram adds these itself). 0 from YouTube so far. Niv's two phone tests on 20.12 never arrived (cause unknown).
+- Environment now allows tally.so, api.tally.so, easymode-workshop.netlify.app (live checks possible from the sandbox).
